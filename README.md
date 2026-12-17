@@ -2,7 +2,7 @@
 
 ### Hi there 👋
 
-I'm **Joshua**, the author of **KrillinAI**. I focus on **AI products and solutions for content growth**.
+I'm **Joshua**, the founder of **KrillinAI**. We focus on **AI products and solutions for content creation & growth**.
 
 **My social media:** [Bilibili](https://space.bilibili.com/242124650) · [Xiaohongshu](https://www.xiaohongshu.com/user/profile/6434dc70000000000e01d692) · [Twitter / X](https://x.com/KrillinAIJunxi)
 
