@@ -34,4 +34,4 @@
 
 ---
 
-🌐 [open-creator.ai](https://www.open-creator.ai) · X [@OpenCreatorHQ](https://x.com/OpenCreatorHQ)
+🌐 [open-creator.ai](https://www.open-creator.ai) · X [@KrillinAIJunxi](https://x.com/KrillinAIJunxi)
