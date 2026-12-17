@@ -4,6 +4,8 @@
 
 我是 **Joshua**，**KrillinAI** 的作者，专注于**内容增长**方向的 AI 产品和解决方案。
 
+**我的社交媒体：** [B 站](https://space.bilibili.com/242124650) · [小红书](https://www.xiaohongshu.com/user/profile/6434dc70000000000e01d692) · [推特 / X](https://x.com/KrillinAIJunxi)
+
 ## 我在做什么
 
 ### 内容创作
@@ -31,7 +33,3 @@
 | [字幕配音](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-tts/SKILL.md) | 根据字幕生成目标语言配音，并可进一步生成配音视频。 |
 | [横屏合成](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-render-horizontal/SKILL.md) | 合成双语字幕横屏视频，或带目标语言字幕的配音视频。 |
 | [流程规划](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-pipeline/SKILL.md) | 以 dry-run 校验多阶段产出计划；实际任务由各阶段 Skill 分别执行。 |
-
----
-
-🌐 [open-creator.ai](https://www.open-creator.ai) · X [@KrillinAIJunxi](https://x.com/KrillinAIJunxi)

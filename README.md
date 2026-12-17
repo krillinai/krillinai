@@ -4,6 +4,8 @@
 
 I'm **Joshua**, the author of **KrillinAI**. I focus on **AI products and solutions for content growth**.
 
+**My social media:** [Bilibili](https://space.bilibili.com/242124650) · [Xiaohongshu](https://www.xiaohongshu.com/user/profile/6434dc70000000000e01d692) · [Twitter / X](https://x.com/KrillinAIJunxi)
+
 ## What I'm building
 
 ### Content creation
@@ -31,7 +33,3 @@ Reusable Agent Skills from [OpenCreator](https://github.com/krillinai/OpenCreato
 | [TTS](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-tts/SKILL.md) | Generate target-language dubbing from subtitles and optionally produce a dubbed video. |
 | [Landscape Render](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-render-horizontal/SKILL.md) | Render landscape videos with bilingual subtitles or dubbed audio and target-language subtitles. |
 | [Pipeline Plan](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-pipeline/SKILL.md) | Validate a multi-stage output plan in dry-run mode; execute actual work through the individual stage Skills. |
-
----
-
-🌐 [open-creator.ai](https://www.open-creator.ai) · X [@KrillinAIJunxi](https://x.com/KrillinAIJunxi)
