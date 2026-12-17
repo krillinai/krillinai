@@ -30,8 +30,6 @@ Reusable Agent Skills from [OpenCreator](https://github.com/krillinai/OpenCreato
 | [Subtitle](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-subtitle/SKILL.md) | Download platform captions or transcribe media, translate subtitles, and produce bilingual or short portrait subtitles. |
 | [TTS](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-tts/SKILL.md) | Generate target-language dubbing from subtitles and optionally produce a dubbed video. |
 | [Landscape Render](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-render-horizontal/SKILL.md) | Render landscape videos with bilingual subtitles or dubbed audio and target-language subtitles. |
-| [Portrait Render](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-render-vertical/SKILL.md) | Compose portrait videos with titles, bilingual subtitles, or dubbing. |
-| [Cover](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-cover/SKILL.md) | Generate a cover image from a complete text prompt and save the image and final prompt. |
 | [Pipeline Plan](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-pipeline/SKILL.md) | Validate a multi-stage output plan in dry-run mode; execute actual work through the individual stage Skills. |
 
 ---

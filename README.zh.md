@@ -30,8 +30,6 @@
 | [字幕生成](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-subtitle/SKILL.md) | 获取平台字幕或转写音视频，翻译并生成双语字幕、竖屏短字幕。 |
 | [字幕配音](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-tts/SKILL.md) | 根据字幕生成目标语言配音，并可进一步生成配音视频。 |
 | [横屏合成](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-render-horizontal/SKILL.md) | 合成双语字幕横屏视频，或带目标语言字幕的配音视频。 |
-| [竖屏合成](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-render-vertical/SKILL.md) | 生成包含标题、双语字幕或配音的竖屏视频。 |
-| [封面生成](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-cover/SKILL.md) | 根据完整文字提示词生成封面，并保存图片与最终提示词。 |
 | [流程规划](https://github.com/krillinai/OpenCreator/blob/master/skills/krillinai-pipeline/SKILL.md) | 以 dry-run 校验多阶段产出计划；实际任务由各阶段 Skill 分别执行。 |
 
 ---
