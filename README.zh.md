@@ -2,7 +2,7 @@
 
 ### 你好 👋
 
-我是 **Joshua**，**KrillinAI** 的创始人。我们专注于**内容创作与增长**方向的 AI 产品和解决方案。
+我是**俊希**，**KrillinAI** 的创始人。我们专注于**内容创作与增长**方向的 AI 产品和解决方案。
 
 **我的社交媒体：** [B 站](https://space.bilibili.com/242124650) · [小红书](https://www.xiaohongshu.com/user/profile/6434dc70000000000e01d692) · [推特 / X](https://x.com/KrillinAIJunxi)
 
