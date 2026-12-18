@@ -19,7 +19,6 @@
 
 | 项目 | 简介 | 星标 |
 | --- | --- | --- |
-| **[Clawee](https://github.com/krillinai/ClaweeAgent)** | 企业级 Growth Agent 平台。 | [![GitHub Stars](https://img.shields.io/github/stars/krillinai/ClaweeAgent?style=flat&label=Stars)](https://github.com/krillinai/ClaweeAgent/stargazers) |
 | **[AIGateway](https://github.com/krillinai/AIGateway)** | 开源、可自托管的企业 AI Gateway，用于治理 Agents、模型与 MCP 工具。 | [![GitHub Stars](https://img.shields.io/github/stars/krillinai/AIGateway?style=flat&label=Stars)](https://github.com/krillinai/AIGateway/stargazers) |
 
 ## Skills

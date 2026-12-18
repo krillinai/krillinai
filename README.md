@@ -19,7 +19,6 @@ I'm **Joshua**, the founder of **KrillinAI**. We focus on **AI products and solu
 
 | Project | What it does | Stars |
 | --- | --- | --- |
-| **[Clawee](https://github.com/krillinai/ClaweeAgent)** | An Enterprise Growth Agent platform. | [![GitHub Stars](https://img.shields.io/github/stars/krillinai/ClaweeAgent?style=flat&label=Stars)](https://github.com/krillinai/ClaweeAgent/stargazers) |
 | **[AIGateway](https://github.com/krillinai/AIGateway)** | An open-source, self-hosted enterprise AI Gateway for governing Agents, models, and MCP tools. | [![GitHub Stars](https://img.shields.io/github/stars/krillinai/AIGateway?style=flat&label=Stars)](https://github.com/krillinai/AIGateway/stargazers) |
 
 ## Skills
