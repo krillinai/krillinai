@@ -13,7 +13,7 @@
 | 项目 | 简介 | 星标 |
 | --- | --- | --- |
 | **[OpenCreator](https://github.com/krillinai/OpenCreator)** | 以视频翻译配音为主的内容创作空间和 Skill 合集。 | [![GitHub Stars](https://img.shields.io/github/stars/krillinai/OpenCreator?style=flat&label=Stars)](https://github.com/krillinai/OpenCreator/stargazers) |
-| **Auteur Studio** | 面向 AI 辅助导演与视频制作的全新本地优先工作室，开发中。 | — |
+| **[MotionBook](https://github.com/krillinai/MotionBook)** | 基于 React 和 Remotion 的视频动效库，提供 101 个可定制组件，用于制作动态图表、标题和产品演示。 | [![GitHub Stars](https://img.shields.io/github/stars/krillinai/MotionBook?style=flat&label=Stars)](https://github.com/krillinai/MotionBook/stargazers) |
 
 ### 企业增长
 

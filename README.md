@@ -13,7 +13,7 @@ I'm **Joshua**, the founder of **KrillinAI**. We focus on **AI products and solu
 | Project | What it does | Stars |
 | --- | --- | --- |
 | **[OpenCreator](https://github.com/krillinai/OpenCreator)** | A content creation workspace and Skill collection centered on video translation and dubbing. | [![GitHub Stars](https://img.shields.io/github/stars/krillinai/OpenCreator?style=flat&label=Stars)](https://github.com/krillinai/OpenCreator/stargazers) |
-| **Auteur Studio** | A new local-first studio for AI-assisted directing and video production, currently in development. | — |
+| **[MotionBook](https://github.com/krillinai/MotionBook)** | 101 customizable React and Remotion components for animated charts, titles, and product demos. | [![GitHub Stars](https://img.shields.io/github/stars/krillinai/MotionBook?style=flat&label=Stars)](https://github.com/krillinai/MotionBook/stargazers) |
 
 ### Enterprise growth
 
